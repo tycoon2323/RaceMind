@@ -1,4 +1,6 @@
-# Muro das boxes
+<img src="racemind.png" width="96" alt="RM">
+
+# RaceMind
 
 Spotter, estratégia, pit wall e ecrã do volante para iRacing, dentro do SimHub.
 
