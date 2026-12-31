@@ -63,6 +63,32 @@ As imagens são de demonstração, com nomes inventados.
 
 As versões novas aparecem na página do plugin, com um botão para atualizar.
 
+## Primeiros passos
+1. **Voz:** no plugin, abre **Spotter**, escolhe a voz e o volume. Desliga o spotter do iRacing, para não falarem os dois.
+2. **Volante:** em **O teu volante**, escolhe a marca e o modelo. No SimHub, em Devices, abre o teu volante e escolhe "RaceMind - Volante".
+3. **Pit wall:** no SimHub, em Devices, abre o teu monitor e escolhe "RaceMind - Pit wall" em Main dashboard. No PC também abre no navegador, em `http://localhost:8777`.
+4. **Overlays no jogo:** põe o iRacing em janela sem margens. No SimHub, em Dash Studio, Overlays, procura "RaceMind - Overlays", carrega em New layout, estica ao ecrã todo e guarda. O resto arruma-se no plugin.
+5. **Overlays na stream:** no OBS, junta uma fonte Navegador de 1920 × 1080 com `http://127.0.0.1:8777/overlay?o=completo`.
+6. **Stream Deck:** no plugin, abre **Stream Deck** e carrega em **Instalar as teclas**. Precisa da aplicação da Elgato 7.1 ou mais nova.
+7. Faz um treino antes da primeira corrida. O programa precisa de umas voltas para conhecer o teu consumo e as curvas.
+
+## Perguntas frequentes
+**Não vejo os overlays.** O iRacing tem de estar em janela sem margens. Em ecrã inteiro não aparece nenhum.
+
+**O jogo ficou mais lento com os overlays.** Em vez do grande, usa só as janelas de que precisas: na lista do SimHub, as que começam por "RaceMind - Jogo".
+
+**Posso ver o pit wall no tablet ou no telemóvel?** Sim, na mesma rede de casa. Liga **Ver noutros aparelhos** na página Início e usa o endereço que aparece.
+
+**Funciona com que carros e pistas?** Lê os dados que o iRacing dá para qualquer carro. As contas dos pneus acertam melhor depois de gravares uns treinos com o teu carro.
+
+**O professor pode falar em corrida?** Sim. Na página Professor, escolhe **Sempre**.
+
+**Como melhoro as contas dos pneus?** Grava a telemetria no iRacing (Alt+L em pista) e faz saídas limpas de 5 a 8 voltas. No fim, volta à garagem e sai outra vez.
+
+**O Windows avisou-me.** O plugin ainda não tem assinatura digital. Descarrega-o só daqui.
+
+**Como tiro o RaceMind?** Fecha o SimHub e apaga `MuroDasBoxes.dll` e `MuroDasBoxes.cfg` da pasta dele.
+
 ## Bom saber
 - Só lê a telemetria. Nunca conduz nem mexe no volante, e só faz pedidos às boxes quando carregas numa tecla.
 - O que aprende contigo fica no teu PC. Só sai se escolheres uma pasta partilhada com os teus amigos.
@@ -93,6 +119,28 @@ Race engineer, spotter, pit wall and dashboards for iRacing, inside SimHub.
 3. The first time, wait a few minutes: the plugin fetches the rest by itself.
 
 New versions show up in the plugin page, with an update button.
+
+### First steps
+1. **Voice:** in the plugin, open **Spotter** and pick a voice and volume. Turn off iRacing's own spotter so they don't talk over each other.
+2. **Wheel:** under **Your wheel**, choose brand and model. In SimHub, under Devices, open your wheel and choose "RaceMind - Volante".
+3. **Pit wall:** in SimHub, under Devices, open your monitor and choose "RaceMind - Pit wall" as Main dashboard, or open `http://localhost:8777` in a browser on the same PC.
+4. **In-game overlays:** run iRacing in borderless window mode. In SimHub, under Dash Studio, Overlays, find "RaceMind - Overlays", press New layout, stretch it to the full screen and save. Arrange the rest in the plugin.
+5. **Stream overlays:** in OBS, add a 1920 × 1080 Browser source with `http://127.0.0.1:8777/overlay?o=completo`.
+6. **Stream Deck:** in the plugin, open **Stream Deck** and install the keys. Needs the Elgato app 7.1 or newer.
+7. Do a practice session before your first race, so it can learn your fuel use and the corners.
+
+### FAQ
+**I can't see the overlays.** iRacing must run in borderless window mode. Nothing shows in full screen.
+
+**The game got slower with the overlays.** Use only the windows you need: in SimHub's list, the ones starting with "RaceMind - Jogo".
+
+**Can I see the pit wall on a tablet or phone?** Yes, on your home network. Turn on viewing from other devices in the Home page and use the address shown there.
+
+**How do I improve the tyre numbers?** Record telemetry in iRacing (Alt+L on track) and do clean runs of 5 to 8 laps. Then go back to the garage and head out again.
+
+**Windows showed a warning.** The plugin is not digitally signed yet. Only download it from here.
+
+**How do I remove it?** Close SimHub and delete `MuroDasBoxes.dll` and `MuroDasBoxes.cfg` from its folder.
 
 It only reads telemetry. It never drives or touches your wheel, and it only sends pit requests when you press a key. What it learns stays on your PC unless you choose a shared folder. Tyre wear, tyre temperature and iRating are estimates. Other drivers show as car numbers; you can turn names on. The screenshots are demos with made-up names. This is a new project, still being tested: report problems in [Issues](../../issues).
 
